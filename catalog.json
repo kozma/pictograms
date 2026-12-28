@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "icons": [
+    {
+      "id": "aquarium",
+      "name": "Akvárium",
+      "category": "Természet",
+      "tags": [
+        "akvárium",
+        "hal",
+        "víz",
+        "akvakertészet",
+        "akvarisztika"
+      ],
+      "created": "2026-12-28",
+      "variants": [
+        {
+          "id": "duotone",
+          "style": "duotone",
+          "colors": "duotone",
+          "size": 200,
+          "png": "icons/aquarium/duotone.png",
+          "svg": "icons/aquarium/duotone.svg"
+        },
+        {
+          "id": "flat-geo",
+          "style": "flat-geo",
+          "colors": "two",
+          "size": 200,
+          "png": "icons/aquarium/flat-geo.png",
+          "svg": "icons/aquarium/flat-geo.svg"
+        }
+      ]
+    },
+    {
+      "id": "bonsai",
+      "name": "Bonsai",
+      "category": "Természet",
+      "tags": [
+        "bonsai",
+        "fa",
+        "kert",
+        "növény",
+        "kertészkedés"
+      ],
+      "created": "2026-12-28",
+      "variants": [
+        {
+          "id": "duotone",
+          "style": "duotone",
+          "colors": "duotone",
+          "size": 200,
+          "png": "icons/bonsai/duotone.png",
+          "svg": "icons/bonsai/duotone.svg"
+        },
+        {
+          "id": "flat-geo",
+          "style": "flat-geo",
+          "colors": "two",
+          "size": 200,
+          "png": "icons/bonsai/flat-geo.png",
+          "svg": "icons/bonsai/flat-geo.svg"
+        },
+        {
+          "id": "flat-geo-multi",
+          "style": "flat-geo",
+          "colors": "multi",
+          "size": 200,
+          "png": "icons/bonsai/flat-geo-multi.png",
+          "svg": "icons/bonsai/flat-geo-multi.svg"
+        }
+      ]
+    },
+    {
+      "id": "candle",
+      "name": "Gyertya",
+      "category": "Alkotás",
+      "tags": [
+        "gyertya",
+        "fény",
+        "viasz",
+        "gyertyakészítés"
+      ],
+      "created": "2026-12-28",
+      "variants": [
+        {
+          "id": "duotone",
+          "style": "duotone",
+          "colors": "duotone",
+          "size": 200,
+          "png": "icons/candle/duotone.png",
+          "svg": "icons/candle/duotone.svg"
+        },
+        {
+          "id": "flat-geo",
+          "style": "flat-geo",
+          "colors": "two",
+          "size": 200,
+          "png": "icons/candle/flat-geo.png",
+          "svg": "icons/candle/flat-geo.svg"
+        },
+        {
+          "id": "flat-geo-multi",
+          "style": "flat-geo",
+          "colors": "multi",
+          "size": 200,
+          "png": "icons/candle/flat-geo-multi.png",
+          "svg": "icons/candle/flat-geo-multi.svg"
+        }
+      ]
+    },
+    {
+      "id": "bicycle",
+      "name": "Kerékpár",
+      "category": "Sport",
+      "tags": [
+        "kerékpár",
+        "bicikli",
+        "kerékpározás",
+        "bringázás"
+      ],
+      "created": "2026-12-28",
+      "variants": [
+        {
+          "id": "duotone",
+          "style": "duotone",
+          "colors": "duotone",
+          "size": 200,
+          "png": "icons/bicycle/duotone.png",
+          "svg": "icons/bicycle/duotone.svg"
+        },
+        {
+          "id": "flat-geo",
+          "style": "flat-geo",
+          "colors": "two",
+          "size": 200,
+          "png": "icons/bicycle/flat-geo.png",
+          "svg": "icons/bicycle/flat-geo.svg"
+        },
+        {
+          "id": "flat-geo-multi",
+          "style": "flat-geo",
+          "colors": "multi",
+          "size": 200,
+          "png": "icons/bicycle/flat-geo-multi.png",
+          "svg": "icons/bicycle/flat-geo-multi.svg"
+        }
+      ]
+    },
+    {
+      "id": "meditation",
+      "name": "Meditáció",
+      "category": "Jóllét",
+      "tags": [
+        "meditáció",
+        "nyugalom",
+        "tudatos jelenlét",
+        "relaxáció"
+      ],
+      "created": "2026-12-28",
+      "variants": [
+        {
+          "id": "duotone",
+          "style": "duotone",
+          "colors": "duotone",
+          "size": 200,
+          "png": "icons/meditation/duotone.png",
+          "svg": "icons/meditation/duotone.svg"
+        },
+        {
+          "id": "flat-geo",
+          "style": "flat-geo",
+          "colors": "two",
+          "size": 200,
+          "png": "icons/meditation/flat-geo.png",
+          "svg": "icons/meditation/flat-geo.svg"
+        }
+      ]
+    },
+    {
+      "id": "origami",
+      "name": "Origami daru",
+      "category": "Alkotás",
+      "tags": [
+        "origami",
+        "daru",
+        "papír",
+        "hajtogatás"
+      ],
+      "created": "2026-12-28",
+      "variants": [
+        {
+          "id": "flat-geo",
+          "style": "flat-geo",
+          "colors": "two",
+          "size": 200,
+          "png": "icons/origami/flat-geo.png",
+          "svg": "icons/origami/flat-geo.svg"
+        },
+        {
+          "id": "flat-geo-multi",
+          "style": "flat-geo",
+          "colors": "multi",
+          "size": 200,
+          "png": "icons/origami/flat-geo-multi.png",
+          "svg": "icons/origami/flat-geo-multi.svg"
+        }
+      ]
+    }
+  ]
+}
