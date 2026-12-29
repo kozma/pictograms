@@ -13,7 +13,7 @@
 main{max-width:1260px;margin:auto;padding:40px 32px 60px}header{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:30px}
 h1{font-size:clamp(30px,5vw,46px);letter-spacing:-.055em;line-height:1.05;margin:0 0 7px;font-weight:720}
 header p{color:var(--muted);margin:0} header a{color:var(--accent);text-decoration:none;font-weight:600;white-space:nowrap}header a:hover{text-decoration:underline}
-.controls{display:grid;grid-template-columns:minmax(200px,1fr) repeat(3,auto);gap:10px;align-items:end;padding:16px;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.controls{display:grid;grid-template-columns:minmax(200px,1fr) repeat(4,auto);gap:10px;align-items:end;padding:16px;background:var(--surface);border:1px solid var(--line);border-radius:16px}
 label{font-size:12px;font-weight:650;display:block;margin-bottom:5px;color:var(--muted)}input,select,button{font:inherit;color:var(--text)} input,select{width:100%;height:42px;border:1px solid var(--line);border-radius:9px;background:white;padding:0 12px}input:focus,select:focus,button:focus-visible,a:focus-visible{outline:2px solid #547eaa;outline-offset:2px}
 .count{margin:19px 0 12px;color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}.card{min-width:0;background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden}
 .preview{display:flex;align-items:center;justify-content:center;height:178px;background:#fff;border-bottom:1px solid #edf0f2}.preview img{width:135px;height:135px;object-fit:contain;display:block}.dark .preview{background:#293845;border-bottom-color:#293845}
@@ -22,7 +22,7 @@ label{font-size:12px;font-weight:650;display:block;margin-bottom:5px;color:var(-
 @media(max-width:390px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.links{flex-wrap:wrap}}
 
 [hidden]{display:none!important}.visual-filter{position:relative;min-width:0;width:170px}.visual-filter.style-filter{width:230px}.visual-trigger{width:100%;height:42px;border:1px solid var(--line);border-radius:9px;background:#fff;padding:0 10px;display:flex;align-items:center;gap:8px;cursor:pointer;text-align:left}.visual-trigger[aria-expanded="true"]{border-color:var(--accent)}.visual-value{display:flex;align-items:center;gap:8px;flex:1;min-width:0}.visual-value span:not(.swatch){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.visual-chevron{flex:none;width:14px;height:14px;color:var(--muted)}.visual-menu{position:absolute;z-index:20;left:0;top:calc(100% + 5px);min-width:max(100%,190px);max-width:calc(100vw - 36px);max-height:300px;overflow:auto;padding:5px;border:1px solid var(--line);background:#fff;border-radius:10px;box-shadow:0 8px 24px #29384522}.style-filter .visual-menu{left:auto;right:0;min-width:max(100%,232px)}.visual-option{display:flex;align-items:center;gap:8px;min-height:36px;padding:5px 8px;border-radius:6px;cursor:pointer;font-size:14px}.visual-option.active{background:#edf4f9}.visual-option[aria-selected="true"]{font-weight:650}.visual-option[aria-selected="true"]::after{content:"✓";margin-left:auto;color:var(--accent)}.visual-option>span:not(.swatch){flex:1}.visual-thumb,.swatch{flex:none;width:26px;height:26px;display:block;object-fit:contain}.swatch{border-radius:6px;border:1px solid #29384519;overflow:hidden}
-@media(max-width:900px){.controls{grid-template-columns:repeat(2,minmax(0,1fr))}.search{grid-column:1/-1}.visual-filter,.visual-filter.style-filter{width:100%}.visual-trigger{padding:0 8px;gap:5px}.visual-value{gap:5px}}
+@media(max-width:1040px){.controls{grid-template-columns:repeat(2,minmax(0,1fr))}.search{grid-column:1/-1}.visual-filter,.visual-filter.style-filter{width:100%}.visual-trigger{padding:0 8px;gap:5px}.visual-value{gap:5px}}
 </style>
 </head>
 <body><main>
@@ -31,6 +31,7 @@ label{font-size:12px;font-weight:650;display:block;margin-bottom:5px;color:var(-
 <div class="search"><label for="q">Keresés</label><input id="q" type="search" placeholder="Név vagy kulcsszó…" autocomplete="off"></div>
 <div class="visual-filter"><label for="category">Kategória</label><select id="category"><option value="">Mindegyik</option></select></div>
 <div class="visual-filter style-filter"><label for="style">Stílus</label><select id="style"><option value="">Mindegyik</option><option value="duotone">Duotone</option><option value="flat-geo-two">Flat geo · 2 szín</option><option value="flat-geo-multi">Flat geo · többszínű</option></select></div>
+<div><label for="sort">Sorrend</label><select id="sort"><option value="alphabetical">Ábécésorrend</option><option value="newest">Legújabb elöl</option></select></div>
 <div><label for="background">Előnézet</label><select id="background"><option value="light">Világos</option><option value="dark">Sötét</option></select></div>
 </section>
 <p class="count" id="count" aria-live="polite">Betöltés…</p>
@@ -40,7 +41,7 @@ label{font-size:12px;font-weight:650;display:block;margin-bottom:5px;color:var(-
 <script>
 'use strict';
 const byId=id=>document.getElementById(id);
-const q=byId('q'),cat=byId('category'),style=byId('style'),background=byId('background'),gallery=byId('gallery'),count=byId('count'),status=byId('status');
+const q=byId('q'),cat=byId('category'),style=byId('style'),sort=byId('sort'),background=byId('background'),gallery=byId('gallery'),count=byId('count'),status=byId('status');
 let icons=[];
 const normalize=s=>String(s??'').normalize('NFD').replace(/\p{Diacritic}/gu,'').toLocaleLowerCase('hu');
 const styleName=v=>v.style==='duotone'?'Duotone':v.colors==='multi'?'Flat geometric · többszínű':'Flat geometric · 2 szín';
@@ -58,6 +59,10 @@ const categoryPalette={
   'Technológia':['#606A75','#99A4AE']
 };
 const variantKey=v=>v.style==='duotone'?'duotone':v.colors==='multi'?'flat-geo-multi':'flat-geo-two';
+function createdTime({icon,v}){
+  const timestamp=Date.parse(v.createdAt??icon.createdAt);
+  return Number.isNaN(timestamp)?-Infinity:timestamp;
+}
 function enhanceSelect(select,visualFor){
   const wrapper=select.parentElement;
   const label=wrapper.querySelector('label');
@@ -159,6 +164,7 @@ function render(){
     const key=v.style==='duotone'?'duotone':v.colors==='multi'?'flat-geo-multi':'flat-geo-two';
     return (!needle||needle.split(/\s+/).every(word=>hay.includes(word)))&&(!cat.value||icon.category===cat.value)&&(!style.value||key===style.value);
   });
+  if(sort.value==='newest')filtered.sort((a,b)=>createdTime(b)-createdTime(a));
   count.textContent=filtered.length+' változat · '+new Set(filtered.map(x=>x.icon.id)).size+' motívum';
   gallery.classList.toggle('dark',background.value==='dark');gallery.replaceChildren();
   if(!filtered.length){const p=document.createElement('p');p.className='empty';p.textContent='Nincs találat.';gallery.append(p);return;}
@@ -182,7 +188,7 @@ async function init(){
   const styleExamples=Object.fromEntries((bicycle?.variants??[]).map(v=>[variantKey(v),v.png]));
   enhanceSelect(cat,name=>categoryPalette[name]?{colors:categoryPalette[name]}:null);
   enhanceSelect(style,key=>styleExamples[key]?{image:styleExamples[key]}:null);
-  for(const control of [q,cat,style,background])control.addEventListener(control===q?'input':'change',render);
+  for(const control of [q,cat,style,sort,background])control.addEventListener(control===q?'input':'change',render);
   render();
  }catch(e){count.textContent='';status.textContent='A katalógus nem tölthető be. Helyi használatnál indíts webszervert.';console.error(e);}
 }
