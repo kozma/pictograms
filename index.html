@@ -17,7 +17,7 @@ header p{color:var(--muted);margin:0} header a{color:var(--accent);text-decorati
 label{font-size:12px;font-weight:650;display:block;margin-bottom:5px;color:var(--muted)}input,select,button{font:inherit;color:var(--text)} input,select{width:100%;height:42px;border:1px solid var(--line);border-radius:9px;background:white;padding:0 12px}input:focus,select:focus,button:focus-visible,a:focus-visible{outline:2px solid #547eaa;outline-offset:2px}
 .count{margin:19px 0 12px;color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}.card{min-width:0;background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden}
 .preview{display:flex;align-items:center;justify-content:center;height:178px;background:#fff;border-bottom:1px solid #edf0f2}.preview img{width:135px;height:135px;object-fit:contain;display:block}.dark .preview{background:#293845;border-bottom-color:#293845}
-.meta{padding:14px 15px 15px}.meta h2{margin:0;font-size:17px;font-weight:680;line-height:1.25}.sub{color:var(--muted);font-size:12px;margin:4px 0 13px}.links{display:flex;gap:8px}.links a,.links button{flex:1;cursor:pointer;text-align:center;padding:7px 8px;border:1px solid var(--line);border-radius:8px;text-decoration:none;background:white;color:var(--text);font-weight:600;font-size:12px}.links a:hover,.links button:hover{background:#edf4f9;border-color:#a6bbc9}.empty{grid-column:1/-1;text-align:center;padding:50px;color:var(--muted);background:#fff;border-radius:12px}.status{color:var(--muted);font-size:13px;margin-top:12px}
+.meta{padding:14px 15px 15px}.meta h2{margin:0;font-size:17px;font-weight:680;line-height:1.25}.sub{color:var(--muted);font-size:12px;margin:4px 0 13px}.links{display:flex;gap:6px;flex-wrap:wrap}.links a,.links button{flex:1 0 auto;cursor:pointer;text-align:center;padding:7px 6px;border:1px solid var(--line);border-radius:8px;text-decoration:none;background:white;color:var(--text);font-weight:600;font-size:12px}.links button:disabled{cursor:wait;opacity:.65}.links a:hover,.links button:not(:disabled):hover{background:#edf4f9;border-color:#a6bbc9}.empty{grid-column:1/-1;text-align:center;padding:50px;color:var(--muted);background:#fff;border-radius:12px}.status{color:var(--muted);font-size:13px;margin-top:12px}
 @media(max-width:780px){main{padding:25px 18px}.controls{grid-template-columns:repeat(2,minmax(0,1fr))}.search{grid-column:1/-1}.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}.preview{height:150px}.preview img{width:110px;height:110px}.meta{padding:12px}header{align-items:start}}
 @media(max-width:390px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.links{flex-wrap:wrap}}
 </style>
@@ -41,6 +41,33 @@ const q=byId('q'),cat=byId('category'),style=byId('style'),background=byId('back
 let icons=[];
 const normalize=s=>String(s??'').normalize('NFD').replace(/\p{Diacritic}/gu,'').toLocaleLowerCase('hu');
 const styleName=v=>v.style==='duotone'?'Duotone':v.colors==='multi'?'Flat geometric · többszínű':'Flat geometric · 2 szín';
+async function copyPng(v,icon,button){
+  if(!navigator.clipboard?.write||typeof ClipboardItem==='undefined'){
+    status.textContent='A böngésző nem támogatja a PNG vágólapra másolását. Használd a PNG letöltőgombot.';
+    button.textContent='Nem támogatott';
+    setTimeout(()=>{button.textContent='Másolás'},2500);
+    return;
+  }
+  button.disabled=true;button.textContent='Másolás…';status.textContent='';
+  try{
+    // Start the clipboard write within the click's user activation.
+    // Fetch the original PNG, not the scaled preview or a screenshot.
+    const png=fetch(v.png).then(response=>{
+      if(!response.ok)throw Error('HTTP '+response.status);
+      return response.blob();
+    }).then(blob=>blob.type==='image/png'?blob:new Blob([blob],{type:'image/png'}));
+    await navigator.clipboard.write([new ClipboardItem({'image/png':png})]);
+    button.textContent='Másolva ✓';
+    status.textContent=icon.name+' – PNG a vágólapra másolva ('+v.size+' × '+v.size+' px).';
+  }catch(error){
+    button.textContent='Sikertelen';
+    status.textContent='Nem sikerült a PNG másolása. Ellenőrizd a böngésző vágólap-engedélyét, vagy töltsd le a PNG-t.';
+    console.error(error);
+  }finally{
+    button.disabled=false;
+    setTimeout(()=>{if(!button.disabled)button.textContent='Másolás'},2500);
+  }
+}
 function render(){
   const needle=normalize(q.value.trim());
   const filtered=icons.flatMap(icon=>icon.variants.map(v=>({icon,v}))).filter(({icon,v})=>{
@@ -58,6 +85,7 @@ function render(){
     const sub=document.createElement('p');sub.className='sub';sub.textContent=styleName(v)+' · '+v.size+' px';
     const links=document.createElement('div');links.className='links';
     for(const format of ['png','svg']){const a=document.createElement('a');a.href=v[format];a.download=icon.id+'-'+v.id+'.'+format;a.textContent=format.toUpperCase();a.setAttribute('aria-label',icon.name+' '+styleName(v)+' '+format.toUpperCase()+' letöltése');links.append(a);}
+    const copy=document.createElement('button');copy.type='button';copy.textContent='Másolás';copy.title='Eredeti méretű PNG másolása a vágólapra';copy.setAttribute('aria-label',icon.name+' '+styleName(v)+' PNG másolása a vágólapra');copy.addEventListener('click',()=>copyPng(v,icon,copy));links.append(copy);
     meta.append(h,sub,links);card.append(preview,meta);gallery.append(card);
   }
 }
