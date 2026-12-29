@@ -30,6 +30,15 @@
           "png": "icons/aquarium/flat-geo.png",
           "svg": "icons/aquarium/flat-geo.svg",
           "createdAt": "2026-12-28T14:18:54+01:00"
+        },
+        {
+          "id": "flat-geo-multi",
+          "style": "flat-geo",
+          "colors": "multi",
+          "size": 200,
+          "png": "icons/aquarium/flat-geo-multi.png",
+          "svg": "icons/aquarium/flat-geo-multi.svg",
+          "createdAt": "2026-12-29T09:55:07+01:00"
         }
       ],
       "createdAt": "2026-12-28T14:18:54+01:00"
@@ -186,6 +195,15 @@
           "png": "icons/meditation/flat-geo.png",
           "svg": "icons/meditation/flat-geo.svg",
           "createdAt": "2026-12-28T14:18:54+01:00"
+        },
+        {
+          "id": "flat-geo-multi",
+          "style": "flat-geo",
+          "colors": "multi",
+          "size": 200,
+          "png": "icons/meditation/flat-geo-multi.png",
+          "svg": "icons/meditation/flat-geo-multi.svg",
+          "createdAt": "2026-12-29T09:55:07+01:00"
         }
       ],
       "createdAt": "2026-12-28T14:18:54+01:00"
@@ -218,6 +236,15 @@
           "png": "icons/origami/flat-geo-multi.png",
           "svg": "icons/origami/flat-geo-multi.svg",
           "createdAt": "2026-12-28T14:18:54+01:00"
+        },
+        {
+          "id": "duotone",
+          "style": "duotone",
+          "colors": "duotone",
+          "size": 200,
+          "png": "icons/origami/duotone.png",
+          "svg": "icons/origami/duotone.svg",
+          "createdAt": "2026-12-29T09:55:07+01:00"
         }
       ],
       "createdAt": "2026-12-28T14:18:54+01:00"
@@ -285,6 +312,24 @@
           "png": "icons/pictograms/flat-geo-multi.png",
           "svg": "icons/pictograms/flat-geo-multi.svg",
           "createdAt": "2026-12-29T08:43:12+01:00"
+        },
+        {
+          "id": "duotone",
+          "style": "duotone",
+          "colors": "duotone",
+          "size": 200,
+          "png": "icons/pictograms/duotone.png",
+          "svg": "icons/pictograms/duotone.svg",
+          "createdAt": "2026-12-29T09:55:07+01:00"
+        },
+        {
+          "id": "flat-geo",
+          "style": "flat-geo",
+          "colors": "two",
+          "size": 200,
+          "png": "icons/pictograms/flat-geo.png",
+          "svg": "icons/pictograms/flat-geo.svg",
+          "createdAt": "2026-12-29T09:55:07+01:00"
         }
       ],
       "createdAt": "2026-12-29T08:43:12+01:00"
