@@ -12,7 +12,6 @@
         "akvakertészet",
         "akvarisztika"
       ],
-      "created": "2026-12-28",
       "variants": [
         {
           "id": "duotone",
@@ -20,7 +19,8 @@
           "colors": "duotone",
           "size": 200,
           "png": "icons/aquarium/duotone.png",
-          "svg": "icons/aquarium/duotone.svg"
+          "svg": "icons/aquarium/duotone.svg",
+          "createdAt": "2026-12-28T14:18:54+01:00"
         },
         {
           "id": "flat-geo",
@@ -28,9 +28,11 @@
           "colors": "two",
           "size": 200,
           "png": "icons/aquarium/flat-geo.png",
-          "svg": "icons/aquarium/flat-geo.svg"
+          "svg": "icons/aquarium/flat-geo.svg",
+          "createdAt": "2026-12-28T14:18:54+01:00"
         }
-      ]
+      ],
+      "createdAt": "2026-12-28T14:18:54+01:00"
     },
     {
       "id": "bonsai",
@@ -43,7 +45,6 @@
         "növény",
         "kertészkedés"
       ],
-      "created": "2026-12-28",
       "variants": [
         {
           "id": "duotone",
@@ -51,7 +52,8 @@
           "colors": "duotone",
           "size": 200,
           "png": "icons/bonsai/duotone.png",
-          "svg": "icons/bonsai/duotone.svg"
+          "svg": "icons/bonsai/duotone.svg",
+          "createdAt": "2026-12-28T14:18:54+01:00"
         },
         {
           "id": "flat-geo",
@@ -59,7 +61,8 @@
           "colors": "two",
           "size": 200,
           "png": "icons/bonsai/flat-geo.png",
-          "svg": "icons/bonsai/flat-geo.svg"
+          "svg": "icons/bonsai/flat-geo.svg",
+          "createdAt": "2026-12-28T14:18:54+01:00"
         },
         {
           "id": "flat-geo-multi",
@@ -67,9 +70,11 @@
           "colors": "multi",
           "size": 200,
           "png": "icons/bonsai/flat-geo-multi.png",
-          "svg": "icons/bonsai/flat-geo-multi.svg"
+          "svg": "icons/bonsai/flat-geo-multi.svg",
+          "createdAt": "2026-12-28T14:18:54+01:00"
         }
-      ]
+      ],
+      "createdAt": "2026-12-28T14:18:54+01:00"
     },
     {
       "id": "candle",
@@ -81,7 +86,6 @@
         "viasz",
         "gyertyakészítés"
       ],
-      "created": "2026-12-28",
       "variants": [
         {
           "id": "duotone",
@@ -89,7 +93,8 @@
           "colors": "duotone",
           "size": 200,
           "png": "icons/candle/duotone.png",
-          "svg": "icons/candle/duotone.svg"
+          "svg": "icons/candle/duotone.svg",
+          "createdAt": "2026-12-28T14:18:54+01:00"
         },
         {
           "id": "flat-geo",
@@ -97,7 +102,8 @@
           "colors": "two",
           "size": 200,
           "png": "icons/candle/flat-geo.png",
-          "svg": "icons/candle/flat-geo.svg"
+          "svg": "icons/candle/flat-geo.svg",
+          "createdAt": "2026-12-28T14:18:54+01:00"
         },
         {
           "id": "flat-geo-multi",
@@ -105,9 +111,11 @@
           "colors": "multi",
           "size": 200,
           "png": "icons/candle/flat-geo-multi.png",
-          "svg": "icons/candle/flat-geo-multi.svg"
+          "svg": "icons/candle/flat-geo-multi.svg",
+          "createdAt": "2026-12-28T14:18:54+01:00"
         }
-      ]
+      ],
+      "createdAt": "2026-12-28T14:18:54+01:00"
     },
     {
       "id": "bicycle",
@@ -119,7 +127,6 @@
         "kerékpározás",
         "bringázás"
       ],
-      "created": "2026-12-28",
       "variants": [
         {
           "id": "duotone",
@@ -127,7 +134,8 @@
           "colors": "duotone",
           "size": 200,
           "png": "icons/bicycle/duotone.png",
-          "svg": "icons/bicycle/duotone.svg"
+          "svg": "icons/bicycle/duotone.svg",
+          "createdAt": "2026-12-28T14:18:54+01:00"
         },
         {
           "id": "flat-geo",
@@ -135,7 +143,8 @@
           "colors": "two",
           "size": 200,
           "png": "icons/bicycle/flat-geo.png",
-          "svg": "icons/bicycle/flat-geo.svg"
+          "svg": "icons/bicycle/flat-geo.svg",
+          "createdAt": "2026-12-28T14:18:54+01:00"
         },
         {
           "id": "flat-geo-multi",
@@ -143,9 +152,11 @@
           "colors": "multi",
           "size": 200,
           "png": "icons/bicycle/flat-geo-multi.png",
-          "svg": "icons/bicycle/flat-geo-multi.svg"
+          "svg": "icons/bicycle/flat-geo-multi.svg",
+          "createdAt": "2026-12-28T14:18:54+01:00"
         }
-      ]
+      ],
+      "createdAt": "2026-12-28T14:18:54+01:00"
     },
     {
       "id": "meditation",
@@ -157,7 +168,6 @@
         "tudatos jelenlét",
         "relaxáció"
       ],
-      "created": "2026-12-28",
       "variants": [
         {
           "id": "duotone",
@@ -165,7 +175,8 @@
           "colors": "duotone",
           "size": 200,
           "png": "icons/meditation/duotone.png",
-          "svg": "icons/meditation/duotone.svg"
+          "svg": "icons/meditation/duotone.svg",
+          "createdAt": "2026-12-28T14:18:54+01:00"
         },
         {
           "id": "flat-geo",
@@ -173,9 +184,11 @@
           "colors": "two",
           "size": 200,
           "png": "icons/meditation/flat-geo.png",
-          "svg": "icons/meditation/flat-geo.svg"
+          "svg": "icons/meditation/flat-geo.svg",
+          "createdAt": "2026-12-28T14:18:54+01:00"
         }
-      ]
+      ],
+      "createdAt": "2026-12-28T14:18:54+01:00"
     },
     {
       "id": "origami",
@@ -187,7 +200,6 @@
         "papír",
         "hajtogatás"
       ],
-      "created": "2026-12-28",
       "variants": [
         {
           "id": "flat-geo",
@@ -195,7 +207,8 @@
           "colors": "two",
           "size": 200,
           "png": "icons/origami/flat-geo.png",
-          "svg": "icons/origami/flat-geo.svg"
+          "svg": "icons/origami/flat-geo.svg",
+          "createdAt": "2026-12-28T14:18:54+01:00"
         },
         {
           "id": "flat-geo-multi",
@@ -203,9 +216,11 @@
           "colors": "multi",
           "size": 200,
           "png": "icons/origami/flat-geo-multi.png",
-          "svg": "icons/origami/flat-geo-multi.svg"
+          "svg": "icons/origami/flat-geo-multi.svg",
+          "createdAt": "2026-12-28T14:18:54+01:00"
         }
-      ]
+      ],
+      "createdAt": "2026-12-28T14:18:54+01:00"
     },
     {
       "id": "fitness",
@@ -218,7 +233,6 @@
         "testmozgás",
         "saját testsúlyos edzés"
       ],
-      "created": "2026-12-29",
       "variants": [
         {
           "id": "duotone",
@@ -226,7 +240,8 @@
           "colors": "duotone",
           "size": 200,
           "png": "icons/fitness/duotone.png",
-          "svg": "icons/fitness/duotone.svg"
+          "svg": "icons/fitness/duotone.svg",
+          "createdAt": "2026-12-29T08:35:36+01:00"
         },
         {
           "id": "flat-geo",
@@ -234,7 +249,8 @@
           "colors": "two",
           "size": 200,
           "png": "icons/fitness/flat-geo.png",
-          "svg": "icons/fitness/flat-geo.svg"
+          "svg": "icons/fitness/flat-geo.svg",
+          "createdAt": "2026-12-29T09:45:09+01:00"
         },
         {
           "id": "flat-geo-multi",
@@ -242,9 +258,11 @@
           "colors": "multi",
           "size": 200,
           "png": "icons/fitness/flat-geo-multi.png",
-          "svg": "icons/fitness/flat-geo-multi.svg"
+          "svg": "icons/fitness/flat-geo-multi.svg",
+          "createdAt": "2026-12-29T09:45:09+01:00"
         }
-      ]
+      ],
+      "createdAt": "2026-12-29T08:35:36+01:00"
     },
     {
       "id": "pictograms",
@@ -258,7 +276,6 @@
         "favicon",
         "meta"
       ],
-      "created": "2026-12-29",
       "variants": [
         {
           "id": "flat-geo-multi",
@@ -266,9 +283,11 @@
           "colors": "multi",
           "size": 200,
           "png": "icons/pictograms/flat-geo-multi.png",
-          "svg": "icons/pictograms/flat-geo-multi.svg"
+          "svg": "icons/pictograms/flat-geo-multi.svg",
+          "createdAt": "2026-12-29T08:43:12+01:00"
         }
-      ]
+      ],
+      "createdAt": "2026-12-29T08:43:12+01:00"
     },
     {
       "id": "30-day-test",
@@ -282,7 +301,6 @@
         "önfejlesztés",
         "naptár"
       ],
-      "created": "2026-12-29",
       "variants": [
         {
           "id": "duotone",
@@ -290,7 +308,8 @@
           "colors": "duotone",
           "size": 200,
           "png": "icons/30-day-test/duotone.png",
-          "svg": "icons/30-day-test/duotone.svg"
+          "svg": "icons/30-day-test/duotone.svg",
+          "createdAt": "2026-12-29T09:40:00+01:00"
         },
         {
           "id": "flat-geo",
@@ -298,7 +317,8 @@
           "colors": "two",
           "size": 200,
           "png": "icons/30-day-test/flat-geo.png",
-          "svg": "icons/30-day-test/flat-geo.svg"
+          "svg": "icons/30-day-test/flat-geo.svg",
+          "createdAt": "2026-12-29T09:40:00+01:00"
         },
         {
           "id": "flat-geo-multi",
@@ -306,9 +326,11 @@
           "colors": "multi",
           "size": 200,
           "png": "icons/30-day-test/flat-geo-multi.png",
-          "svg": "icons/30-day-test/flat-geo-multi.svg"
+          "svg": "icons/30-day-test/flat-geo-multi.svg",
+          "createdAt": "2026-12-29T09:40:00+01:00"
         }
-      ]
+      ],
+      "createdAt": "2026-12-29T09:40:00+01:00"
     }
   ]
 }
