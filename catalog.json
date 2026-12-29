@@ -227,6 +227,22 @@
           "size": 200,
           "png": "icons/fitness/duotone.png",
           "svg": "icons/fitness/duotone.svg"
+        },
+        {
+          "id": "flat-geo",
+          "style": "flat-geo",
+          "colors": "two",
+          "size": 200,
+          "png": "icons/fitness/flat-geo.png",
+          "svg": "icons/fitness/flat-geo.svg"
+        },
+        {
+          "id": "flat-geo-multi",
+          "style": "flat-geo",
+          "colors": "multi",
+          "size": 200,
+          "png": "icons/fitness/flat-geo-multi.png",
+          "svg": "icons/fitness/flat-geo-multi.svg"
         }
       ]
     },
