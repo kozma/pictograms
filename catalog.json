@@ -206,6 +206,29 @@
           "svg": "icons/origami/flat-geo-multi.svg"
         }
       ]
+    },
+    {
+      "id": "fitness",
+      "name": "Edzés",
+      "category": "Sport",
+      "tags": [
+        "edzés",
+        "torna",
+        "fitnesz",
+        "testmozgás",
+        "saját testsúlyos edzés"
+      ],
+      "created": "2026-12-29",
+      "variants": [
+        {
+          "id": "duotone",
+          "style": "duotone",
+          "colors": "duotone",
+          "size": 200,
+          "png": "icons/fitness/duotone.png",
+          "svg": "icons/fitness/duotone.svg"
+        }
+      ]
     }
   ]
 }
