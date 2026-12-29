@@ -178,8 +178,8 @@ async function init(){
   const response=await fetch('catalog.json',{cache:'no-cache'});if(!response.ok)throw Error('HTTP '+response.status);
   const data=await response.json();icons=data.icons; if(!Array.isArray(icons))throw Error('invalid catalog');
   icons.sort((a,b)=>a.name.localeCompare(b.name,'hu'));for(const name of [...new Set(icons.map(x=>x.category))].sort((a,b)=>a.localeCompare(b,'hu'))){const opt=document.createElement('option');opt.value=opt.textContent=name;cat.append(opt);}
-  const bonsai=icons.find(icon=>icon.id==='bonsai');
-  const styleExamples=Object.fromEntries((bonsai?.variants??[]).map(v=>[variantKey(v),v.png]));
+  const bicycle=icons.find(icon=>icon.id==='bicycle');
+  const styleExamples=Object.fromEntries((bicycle?.variants??[]).map(v=>[variantKey(v),v.png]));
   enhanceSelect(cat,name=>categoryPalette[name]?{colors:categoryPalette[name]}:null);
   enhanceSelect(style,key=>styleExamples[key]?{image:styleExamples[key]}:null);
   for(const control of [q,cat,style,background])control.addEventListener(control===q?'input':'change',render);
