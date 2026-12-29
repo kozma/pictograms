@@ -229,6 +229,30 @@
           "svg": "icons/fitness/duotone.svg"
         }
       ]
+    },
+    {
+      "id": "pictograms",
+      "name": "Piktogramok",
+      "category": "Alkotás",
+      "tags": [
+        "piktogram",
+        "ikon",
+        "gyűjtemény",
+        "geometria",
+        "favicon",
+        "meta"
+      ],
+      "created": "2026-12-29",
+      "variants": [
+        {
+          "id": "flat-geo-multi",
+          "style": "flat-geo",
+          "colors": "multi",
+          "size": 200,
+          "png": "icons/pictograms/flat-geo-multi.png",
+          "svg": "icons/pictograms/flat-geo-multi.svg"
+        }
+      ]
     }
   ]
 }
