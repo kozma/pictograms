@@ -398,6 +398,24 @@
           "png": "icons/motivation/duotone.png",
           "svg": "icons/motivation/duotone.svg",
           "createdAt": "2026-12-29T12:00:21+01:00"
+        },
+        {
+          "id": "flat-geo",
+          "style": "flat-geo",
+          "colors": "two",
+          "size": 200,
+          "png": "icons/motivation/flat-geo.png",
+          "svg": "icons/motivation/flat-geo.svg",
+          "createdAt": "2026-12-29T12:09:47+01:00"
+        },
+        {
+          "id": "flat-geo-multi",
+          "style": "flat-geo",
+          "colors": "multi",
+          "size": 200,
+          "png": "icons/motivation/flat-geo-multi.png",
+          "svg": "icons/motivation/flat-geo-multi.svg",
+          "createdAt": "2026-12-29T12:09:48+01:00"
         }
       ],
       "createdAt": "2026-12-29T12:00:21+01:00"
