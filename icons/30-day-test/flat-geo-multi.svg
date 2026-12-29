@@ -1,8 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 100 100">
+  <g transform="translate(-10 -10) scale(1.2)">
   <rect x="18" y="22" width="64" height="63" rx="8" fill="#6550A7"/>
   <path d="M18 37V30Q18 22 26 22H74Q82 22 82 30V37Z" fill="#25C6BC"/>
   <rect x="31.5" y="15" width="5" height="15" rx="2.5" fill="#6550A7"/>
   <rect x="63.5" y="15" width="5" height="15" rx="2.5" fill="#6550A7"/>
   <path d="M29 49C33 45 45 45 45 53C45 57 42 60 36 60C44 60 47 63 47 68C47 77 34 78 28 73" fill="none" stroke="#FFC044" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="56" y="46.5" width="16" height="29" rx="8" fill="none" stroke="#FFC044" stroke-width="4.7"/>
+  </g>
 </svg>
