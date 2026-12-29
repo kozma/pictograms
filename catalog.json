@@ -376,6 +376,31 @@
         }
       ],
       "createdAt": "2026-12-29T09:40:00+01:00"
+    },
+    {
+      "id": "motivation",
+      "name": "Motiváció",
+      "category": "Általános",
+      "tags": [
+        "motiváció",
+        "lendület",
+        "cél",
+        "inspiráció",
+        "szikra",
+        "hegycsúcs"
+      ],
+      "variants": [
+        {
+          "id": "duotone",
+          "style": "duotone",
+          "colors": "duotone",
+          "size": 200,
+          "png": "icons/motivation/duotone.png",
+          "svg": "icons/motivation/duotone.svg",
+          "createdAt": "2026-12-29T12:00:21+01:00"
+        }
+      ],
+      "createdAt": "2026-12-29T12:00:21+01:00"
     }
   ]
 }
