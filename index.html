@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Piktogramok</title>
+<title>Piktogram nézőke</title>
 <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
 <link rel="icon" type="image/svg+xml" sizes="any" href="icons/pictograms/flat-geo-multi.svg">
 <meta name="description" content="Személyes piktogramgyűjtemény duotone és flat geometric stílusban.">
@@ -20,18 +20,21 @@ label{font-size:12px;font-weight:650;display:block;margin-bottom:5px;color:var(-
 .meta{padding:14px 15px 15px}.meta h2{margin:0;font-size:17px;font-weight:680;line-height:1.25}.sub{color:var(--muted);font-size:12px;margin:4px 0 13px}.links{display:flex;justify-content:flex-end;gap:5px;flex-wrap:wrap}.links a,.links button{flex:0 0 30px;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;border:1px solid var(--line);border-radius:7px;text-decoration:none;background:white;color:var(--text);line-height:1}.links svg{display:block;width:17px;height:17px;pointer-events:none}.links button[data-state="success"]{color:#26784e;border-color:#a6cbb5}.links button[data-state="error"]{color:#a63b3b;border-color:#e4b7b7}.links button:disabled{cursor:wait;opacity:.65}.links a:hover,.links button:not(:disabled):hover{background:#edf4f9;border-color:#a6bbc9}.empty{grid-column:1/-1;text-align:center;padding:50px;color:var(--muted);background:#fff;border-radius:12px}.status{color:var(--muted);font-size:13px;margin-top:12px}
 @media(max-width:780px){main{padding:25px 18px}.controls{grid-template-columns:repeat(2,minmax(0,1fr))}.search{grid-column:1/-1}.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}.preview{height:150px}.preview img{width:110px;height:110px}.meta{padding:12px}header{align-items:start}}
 @media(max-width:390px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.links{flex-wrap:wrap}}
+
+[hidden]{display:none!important}.visual-filter{position:relative;min-width:0;width:170px}.visual-filter.style-filter{width:230px}.visual-trigger{width:100%;height:42px;border:1px solid var(--line);border-radius:9px;background:#fff;padding:0 10px;display:flex;align-items:center;gap:8px;cursor:pointer;text-align:left}.visual-trigger[aria-expanded="true"]{border-color:var(--accent)}.visual-value{display:flex;align-items:center;gap:8px;flex:1;min-width:0}.visual-value span:not(.swatch){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.visual-chevron{flex:none;width:14px;height:14px;color:var(--muted)}.visual-menu{position:absolute;z-index:20;left:0;top:calc(100% + 5px);min-width:max(100%,190px);max-width:calc(100vw - 36px);max-height:300px;overflow:auto;padding:5px;border:1px solid var(--line);background:#fff;border-radius:10px;box-shadow:0 8px 24px #29384522}.style-filter .visual-menu{left:auto;right:0;min-width:max(100%,232px)}.visual-option{display:flex;align-items:center;gap:8px;min-height:36px;padding:5px 8px;border-radius:6px;cursor:pointer;font-size:14px}.visual-option.active{background:#edf4f9}.visual-option[aria-selected="true"]{font-weight:650}.visual-option[aria-selected="true"]::after{content:"✓";margin-left:auto;color:var(--accent)}.visual-option>span:not(.swatch){flex:1}.visual-thumb,.swatch{flex:none;width:26px;height:26px;display:block;object-fit:contain}.swatch{border-radius:6px;border:1px solid #29384519;overflow:hidden}
+@media(max-width:900px){.controls{grid-template-columns:repeat(2,minmax(0,1fr))}.search{grid-column:1/-1}.visual-filter,.visual-filter.style-filter{width:100%}.visual-trigger{padding:0 8px;gap:5px}.visual-value{gap:5px}}
 </style>
 </head>
 <body><main>
-<header><div><h1>Piktogramok</h1><p>Duotone &amp; flat geometric</p></div><a href="https://github.com/kozma/pictograms" target="_blank" rel="noopener">GitHub ↗</a></header>
+<header><div><h1>Piktogram nézőke</h1><p>Duotone &amp; flat geometric</p></div><a href="https://github.com/kozma/pictograms" target="_blank" rel="noopener">GitHub ↗</a></header>
 <section class="controls" aria-label="Katalógusszűrők">
 <div class="search"><label for="q">Keresés</label><input id="q" type="search" placeholder="Név vagy kulcsszó…" autocomplete="off"></div>
-<div><label for="category">Kategória</label><select id="category"><option value="">Mindegyik</option></select></div>
-<div><label for="style">Stílus</label><select id="style"><option value="">Mindegyik</option><option value="duotone">Duotone</option><option value="flat-geo-two">Flat geo · 2 szín</option><option value="flat-geo-multi">Flat geo · többszínű</option></select></div>
+<div class="visual-filter"><label for="category">Kategória</label><select id="category"><option value="">Mindegyik</option></select></div>
+<div class="visual-filter style-filter"><label for="style">Stílus</label><select id="style"><option value="">Mindegyik</option><option value="duotone">Duotone</option><option value="flat-geo-two">Flat geo · 2 szín</option><option value="flat-geo-multi">Flat geo · többszínű</option></select></div>
 <div><label for="background">Előnézet</label><select id="background"><option value="light">Világos</option><option value="dark">Sötét</option></select></div>
 </section>
 <p class="count" id="count" aria-live="polite">Betöltés…</p>
-<section class="grid" id="gallery" aria-label="Piktogramgaléria"></section>
+<section class="grid" id="gallery" aria-label="Piktogram nézőke"></section>
 <p class="status" id="status" role="status"></p>
 </main>
 <script>
@@ -41,6 +44,72 @@ const q=byId('q'),cat=byId('category'),style=byId('style'),background=byId('back
 let icons=[];
 const normalize=s=>String(s??'').normalize('NFD').replace(/\p{Diacritic}/gu,'').toLocaleLowerCase('hu');
 const styleName=v=>v.style==='duotone'?'Duotone':v.colors==='multi'?'Flat geometric · többszínű':'Flat geometric · 2 szín';
+
+const categoryPalette={
+  'Általános':['#426A91','#8BB2D2'],
+  'Természet':['#507D66','#86AA8E'],
+  'Alkotás':['#AC7750','#D7A77D'],
+  'Egészség':['#AC5960','#D99A9C'],
+  'Kultúra':['#82719E','#B9AACF'],
+  'Jóllét':['#82719E','#B9AACF'],
+  'Sport':['#43858B','#77AEB1'],
+  'Ételek':['#B28C40','#D9BC77'],
+  'Étel':['#B28C40','#D9BC77'],
+  'Technológia':['#606A75','#99A4AE']
+};
+const variantKey=v=>v.style==='duotone'?'duotone':v.colors==='multi'?'flat-geo-multi':'flat-geo-two';
+function enhanceSelect(select,visualFor){
+  const wrapper=select.parentElement;
+  const label=wrapper.querySelector('label');
+  const trigger=document.createElement('button');trigger.type='button';trigger.id=select.id+'-trigger';trigger.className='visual-trigger';trigger.setAttribute('role','combobox');trigger.setAttribute('aria-haspopup','listbox');trigger.setAttribute('aria-expanded','false');
+  label.id=select.id+'-label';label.htmlFor=trigger.id;
+  const value=document.createElement('span');value.className='visual-value';value.id=select.id+'-value';
+  trigger.setAttribute('aria-labelledby',label.id+' '+value.id);
+  const chevron=document.createElement('span');chevron.className='visual-chevron';chevron.setAttribute('aria-hidden','true');chevron.innerHTML='<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m4 6 4 4 4-4"/></svg>';
+  trigger.append(value,chevron);
+  const menu=document.createElement('div');menu.id=select.id+'-menu';menu.className='visual-menu';menu.setAttribute('role','listbox');menu.setAttribute('aria-labelledby',label.id);menu.hidden=true;trigger.setAttribute('aria-controls',menu.id);
+  const options=Array.from(select.options);
+  const content=(parent,option)=>{
+    const visual=visualFor(option.value);
+    if(visual?.image){const img=document.createElement('img');img.className='visual-thumb';img.src=visual.image;img.alt='';parent.append(img);}
+    if(visual?.colors){const swatch=document.createElement('span');swatch.className='swatch';swatch.setAttribute('aria-hidden','true');swatch.style.background='linear-gradient(90deg, '+visual.colors[0]+' 0 50%, '+visual.colors[1]+' 50% 100%)';parent.append(swatch);}
+    const name=document.createElement('span');name.textContent=option.textContent;parent.append(name);
+  };
+  let active=select.selectedIndex;
+  const rows=options.map((option,i)=>{
+    const row=document.createElement('div');row.className='visual-option';row.id=select.id+'-option-'+i;row.setAttribute('role','option');content(row,option);
+    row.addEventListener('pointermove',()=>activate(i,false));row.addEventListener('click',()=>choose(i));menu.append(row);return row;
+  });
+  const sync=()=>{value.replaceChildren();content(value,options[select.selectedIndex]);rows.forEach((row,i)=>row.setAttribute('aria-selected',String(i===select.selectedIndex)));};
+  function activate(i,scroll=true){active=Math.max(0,Math.min(rows.length-1,i));rows.forEach((row,j)=>row.classList.toggle('active',j===active));trigger.setAttribute('aria-activedescendant',rows[active].id);if(scroll)rows[active].scrollIntoView({block:'nearest'});}
+  function close(){menu.hidden=true;trigger.setAttribute('aria-expanded','false');trigger.removeAttribute('aria-activedescendant');}
+  function open(){menu.hidden=false;trigger.setAttribute('aria-expanded','true');activate(select.selectedIndex);}
+  function choose(i){select.selectedIndex=i;sync();close();trigger.focus();select.dispatchEvent(new Event('change',{bubbles:true}));}
+  // Keep the combobox focused when a pointer selects a listbox option.
+  menu.addEventListener('mousedown',e=>e.preventDefault());
+  trigger.addEventListener('click',()=>menu.hidden?open():close());
+  trigger.addEventListener('keydown',e=>{
+    if(e.key==='Escape'){if(!menu.hidden){e.preventDefault();close();}return;}
+    if(e.key==='Tab'){close();return;}
+    if(['ArrowDown','ArrowUp','Home','End',' ','Enter'].includes(e.key)){
+      e.preventDefault();
+      if(menu.hidden){open();if(e.key==='Home')activate(0);if(e.key==='End')activate(rows.length-1);return;}
+      if(e.key==='ArrowDown')activate(active+1);
+      else if(e.key==='ArrowUp')activate(active-1);
+      else if(e.key==='Home')activate(0);
+      else if(e.key==='End')activate(rows.length-1);
+      else choose(active);
+    }else if(e.key.length===1&&!e.ctrlKey&&!e.metaKey&&!e.altKey){
+      if(menu.hidden)open();
+      const match=options.findIndex(option=>normalize(option.textContent).startsWith(normalize(e.key)));
+      if(match>=0){e.preventDefault();activate(match);}
+    }
+  });
+  document.addEventListener('pointerdown',e=>{if(!wrapper.contains(e.target))close();});
+  wrapper.addEventListener('focusout',e=>{if(!wrapper.contains(e.relatedTarget))close();});
+  select.addEventListener('change',sync);
+  sync();select.hidden=true;wrapper.append(trigger,menu);
+}
 const glyphs={
   png:'<rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m3 17 5-5 4 4 3-3 6 6"/>',
   svg:'<path d="M5 18C13 18 11 6 19 6M5 18H13M11 6H19"/><rect x="3" y="16" width="4" height="4" rx=".5" fill="white"/><rect x="17" y="4" width="4" height="4" rx=".5" fill="white"/><circle cx="13" cy="18" r="1.5" fill="white"/><circle cx="11" cy="6" r="1.5" fill="white"/>',
@@ -109,6 +178,10 @@ async function init(){
   const response=await fetch('catalog.json',{cache:'no-cache'});if(!response.ok)throw Error('HTTP '+response.status);
   const data=await response.json();icons=data.icons; if(!Array.isArray(icons))throw Error('invalid catalog');
   icons.sort((a,b)=>a.name.localeCompare(b.name,'hu'));for(const name of [...new Set(icons.map(x=>x.category))].sort((a,b)=>a.localeCompare(b,'hu'))){const opt=document.createElement('option');opt.value=opt.textContent=name;cat.append(opt);}
+  const bonsai=icons.find(icon=>icon.id==='bonsai');
+  const styleExamples=Object.fromEntries((bonsai?.variants??[]).map(v=>[variantKey(v),v.png]));
+  enhanceSelect(cat,name=>categoryPalette[name]?{colors:categoryPalette[name]}:null);
+  enhanceSelect(style,key=>styleExamples[key]?{image:styleExamples[key]}:null);
   for(const control of [q,cat,style,background])control.addEventListener(control===q?'input':'change',render);
   render();
  }catch(e){count.textContent='';status.textContent='A katalógus nem tölthető be. Helyi használatnál indíts webszervert.';console.error(e);}
