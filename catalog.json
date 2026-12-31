@@ -419,6 +419,48 @@
         }
       ],
       "createdAt": "2026-12-29T12:00:21+01:00"
+    },
+    {
+      "id": "medicine",
+      "name": "Gyógyszer",
+      "category": "Egészség",
+      "tags": [
+        "gyógyszer",
+        "tabletta",
+        "kapszula",
+        "gyógykezelés",
+        "egészség"
+      ],
+      "variants": [
+        {
+          "id": "duotone",
+          "style": "duotone",
+          "colors": "duotone",
+          "size": 200,
+          "png": "icons/medicine/duotone.png",
+          "svg": "icons/medicine/duotone.svg",
+          "createdAt": "2026-12-31T22:12:23+01:00"
+        },
+        {
+          "id": "flat-geo",
+          "style": "flat-geo",
+          "colors": "two",
+          "size": 200,
+          "png": "icons/medicine/flat-geo.png",
+          "svg": "icons/medicine/flat-geo.svg",
+          "createdAt": "2026-12-31T22:13:18+01:00"
+        },
+        {
+          "id": "flat-geo-multi",
+          "style": "flat-geo",
+          "colors": "multi",
+          "size": 200,
+          "png": "icons/medicine/flat-geo-multi.png",
+          "svg": "icons/medicine/flat-geo-multi.svg",
+          "createdAt": "2026-12-31T22:13:18+01:00"
+        }
+      ],
+      "createdAt": "2026-12-31T22:12:23+01:00"
     }
   ]
 }
