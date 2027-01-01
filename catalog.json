@@ -504,6 +504,49 @@
         }
       ],
       "createdAt": "2027-01-01T07:36:12+01:00"
+    },
+    {
+      "id": "sleep",
+      "name": "Alvás",
+      "category": "Jóllét",
+      "tags": [
+        "alvás",
+        "ágy",
+        "hold",
+        "pihenés",
+        "éjszaka",
+        "regeneráció"
+      ],
+      "variants": [
+        {
+          "id": "duotone",
+          "style": "duotone",
+          "colors": "duotone",
+          "size": 200,
+          "png": "icons/sleep/duotone.png",
+          "svg": "icons/sleep/duotone.svg",
+          "createdAt": "2027-01-01T08:33:55+01:00"
+        },
+        {
+          "id": "flat-geo",
+          "style": "flat-geo",
+          "colors": "two",
+          "size": 200,
+          "png": "icons/sleep/flat-geo.png",
+          "svg": "icons/sleep/flat-geo.svg",
+          "createdAt": "2027-01-01T08:33:55+01:00"
+        },
+        {
+          "id": "flat-geo-multi",
+          "style": "flat-geo",
+          "colors": "multi",
+          "size": 200,
+          "png": "icons/sleep/flat-geo-multi.png",
+          "svg": "icons/sleep/flat-geo-multi.svg",
+          "createdAt": "2027-01-01T08:33:55+01:00"
+        }
+      ],
+      "createdAt": "2027-01-01T08:33:55+01:00"
     }
   ]
 }
