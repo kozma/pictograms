@@ -461,6 +461,31 @@
         }
       ],
       "createdAt": "2026-12-31T22:12:23+01:00"
+    },
+    {
+      "id": "toothbrushing",
+      "name": "Fogmosás",
+      "category": "Jóllét",
+      "tags": [
+        "fogmosás",
+        "fogkefe",
+        "fog",
+        "szájhigiénia",
+        "friss lehelet",
+        "tisztaság"
+      ],
+      "variants": [
+        {
+          "id": "duotone",
+          "style": "duotone",
+          "colors": "duotone",
+          "size": 200,
+          "png": "icons/toothbrushing/duotone.png",
+          "svg": "icons/toothbrushing/duotone.svg",
+          "createdAt": "2027-01-01T07:36:12+01:00"
+        }
+      ],
+      "createdAt": "2027-01-01T07:36:12+01:00"
     }
   ]
 }
