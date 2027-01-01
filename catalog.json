@@ -483,6 +483,24 @@
           "png": "icons/toothbrushing/duotone.png",
           "svg": "icons/toothbrushing/duotone.svg",
           "createdAt": "2027-01-01T07:36:12+01:00"
+        },
+        {
+          "id": "flat-geo",
+          "style": "flat-geo",
+          "colors": "two",
+          "size": 200,
+          "png": "icons/toothbrushing/flat-geo.png",
+          "svg": "icons/toothbrushing/flat-geo.svg",
+          "createdAt": "2027-01-01T07:37:14+01:00"
+        },
+        {
+          "id": "flat-geo-multi",
+          "style": "flat-geo",
+          "colors": "multi",
+          "size": 200,
+          "png": "icons/toothbrushing/flat-geo-multi.png",
+          "svg": "icons/toothbrushing/flat-geo-multi.svg",
+          "createdAt": "2027-01-01T07:37:14+01:00"
         }
       ],
       "createdAt": "2027-01-01T07:36:12+01:00"
